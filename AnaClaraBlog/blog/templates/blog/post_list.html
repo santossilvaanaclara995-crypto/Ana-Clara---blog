@@ -1,0 +1,17 @@
+Teste a IA diretamente nos seus apps favoritos … Use o Gemini para criar rascunhos e editar conteúdo, e tenha acesso à IA de última geração do Google com o Gemini Pro por R$ 96,99 R$ 0 durante 1 mês
+{% extends 'blog/base.html' %}
+
+{% block title %}Lista de Posts{% endblock %}
+
+{% block content %}
+    {% for post in posts %}
+        <article>
+            <h2>{{ post.title }}</h2>
+            <p><em>{{ post.published_date }}</em></p>
+            <p>{{ post.text|linebreaksbr }}</p>
+        </article>
+        <hr>
+    {% empty %}
+        <p>Nenhum post disponível ainda.</p>
+    {% endfor %}
+{% endblock %}
